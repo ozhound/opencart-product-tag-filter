@@ -26,3 +26,35 @@ Adds a tag filter field to the admin product list that:
 - Supports partial matching
 - Maintains filter state across pagination
 - Uses OCMOD (no core file modifications)
+
+---
+
+## Downloads Folder Organizer
+
+A standalone shell script (`organize-downloads.sh`) is included to sort files in a Downloads folder into subdirectories by type.
+
+### Usage
+
+```bash
+# Organize ~/Downloads (default)
+./organize-downloads.sh
+
+# Organize a specific directory
+./organize-downloads.sh /path/to/folder
+```
+
+### Categories
+
+| Folder | File types |
+|---|---|
+| Images | jpg, png, gif, svg, webp, psd, ... |
+| Videos | mp4, mkv, avi, mov, webm, ... |
+| Music | mp3, wav, flac, aac, ogg, ... |
+| Documents | pdf, doc/x, xls/x, ppt/x, txt, csv, epub, ... |
+| Archives | zip, tar, gz, 7z, rar, ... |
+| Installers | exe, msi, dmg, deb, rpm, ... |
+| DiskImages | iso, img, vmdk, ... |
+| Code | py, js, ts, sh, go, rs, html, css, json, ... |
+| Fonts | ttf, otf, woff, woff2, ... |
+| Torrents | torrent, metalink |
+| Other | Everything else |
